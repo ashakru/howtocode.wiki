@@ -11,3 +11,6 @@ Usually, when downloading data from a sequencing core facility, all information 
 
 4. Download the data:  
 `mget SLX-1234*` 
+
+5. Disconnect  
+`bye`
